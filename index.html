@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milena ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<section class="hero">
+
+    <h1>Para Milena ❤️</h1>
+
+    <p class="subtitle">
+        Eu fiz esse cantinho só para guardar um pouco da nossa história.
+    </p>
+
+    <button onclick="abrirCarta()">
+        Abrir Carta 💌
+    </button>
+
+</section>
+
+<section id="carta" class="card hidden">
+
+    <h2>Minha Carta Para Você</h2>
+
+    <p id="textoCarta"></p>
+
+</section>
+
+<section class="contador">
+
+    <h2>Tempo desde 06/03/2025 ❤️</h2>
+
+    <div id="contador"></div>
+
+</section>
+
+<section class="galeria">
+
+    <h2>Nossos Momentos 📸</h2>
+
+    <div class="fotos">
+
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+        <img src="foto4.jpg">
+        <img src="foto5.jpg">
+
+    </div>
+
+</section>
+
+<section class="mensagens">
+
+    <h2>Mensagens Secretas 🎁</h2>
+
+    <button onclick="mensagem(1)">Abra quando estiver triste</button>
+    <button onclick="mensagem(2)">Abra quando sentir saudade</button>
+    <button onclick="mensagem(3)">Abra quando precisar sorrir</button>
+
+</section>
+
+<section class="final">
+
+    <div class="final-card">
+
+        <h1>Milena ❤️</h1>
+
+        <p>
+            Eu poderia te dar flores que murcham.<br>
+            Chocolates que acabam.<br><br>
+
+            Mas preferi te dar algo que pode ficar para sempre:<br>
+            <span>nossa história.</span>
+        </p>
+
+        <h2>Eu te amo infinitamente ❤️</h2>
+
+    </div>
+
+</section>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="btnMusica" onclick="tocarMusica()">
+    🎵 Tocar nossa música
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
